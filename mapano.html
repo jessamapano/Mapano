@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unique Navbar</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #704457;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    /* NAVBAR */
+    .navbar {
+        position: sticky;
+        top: 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        background: rgba(245, 241, 242, 0.15);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(252, 244, 248, 0.3);
+    }
+
+    .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: #ff69b4;
+        letter-spacing: 2px;
+    }
+
+    .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        margin-left: 1100px;
+        padding: 0;
+        font-size: 20px;
+    }
+
+    .nav-links li {
+        position: relative;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: white;
+        font-weight: 500;
+        padding: 8px 0;
+        transition: 0.3s;
+    }
+
+    /* Sliding underline effect */
+    .nav-links a::after {
+        content: "";
+        position: absolute;
+        width: 0%;
+        height: 3px;
+        left: 0;
+        bottom: 0;
+        background: linear-gradient(90deg, #ff1493, #ff69b4);
+        transition: 0.4s ease;
+        border-radius: 5px;
+    }
+
+    .nav-links a:hover::after {
+        width: 100%;
+    }
+
+    /* Glow hover */
+    .nav-links a:hover {
+        color: #ff69b4;
+        text-shadow: 0 0 8px #ff1493;
+    }
+
+    /* Cute Button */
+    .nav-btn {
+        background: linear-gradient(90deg, #ff1493, #ff69b4);
+        border: none;
+        padding: 10px 20px;
+        border-radius: 25px;
+        color: black;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .nav-btn:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 15px #ff69b4;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+        .nav-links {
+            display: none;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">🌺 Sugar Lily</div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <button class="nav-btn">Join 🌸</button>
+</nav>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lily Bloom 🌸</title>
+
+<style>
+    
+
+    
+
+    .hero {
+        height: 85vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(to right, #000000, #1a001a);
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero h2 {
+        font-size: 48px;
+        color: #ff69b4;
+        margin-bottom: 15px;
+    }
+
+    .hero p {
+        font-size: 18px;
+        max-width: 650px;
+        color: #ddd;
+        margin-bottom: 25px;
+        line-height: 1.6;
+    }
+
+    .btn {
+        background: #ff69b4;
+        color: black;
+        padding: 14px 30px;
+        border: none;
+        border-radius: 30px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #ff1493;
+        color: white;
+        transform: scale(1.05);
+        box-shadow: 0 0 15px #ff69b4;
+    }
+
+    .about {
+        padding: 60px 20px;
+        text-align: center;
+        background: #111;
+    }
+
+    .about h3 {
+        color: #ff69b4;
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .about p {
+        max-width: 700px;
+        margin: auto;
+        color: #ccc;
+        line-height: 1.7;
+    }
+
+    footer {
+        background: #b47f9c;
+        text-align: center;
+        padding: 15px;
+        color: #f7e5ee;
+    }
+
+    @media (max-width: 768px) {
+        .hero h2 {
+            font-size: 32px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <h2>Elegant. Pure. Beautiful.</h2>
+    <p>
+        Lilies are one of the most graceful and symbolic flowers in the world. 
+        Known for their stunning petals and sweet fragrance, they represent purity, love, and renewal.
+        Discover the beauty of lilies in every bloom.
+    </p>
+    <button class="btn">Explore Lilies</button>
+</section>
+
+
+<footer>
+    © 2026 Lily Bloom | Designed with 🌸 & 💖
+</footer>
+
+
+</body>
+</html>
